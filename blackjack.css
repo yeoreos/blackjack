@@ -1,0 +1,11 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: #ffffff;
+    font-weight: bold;
+}
+
+#message-el {
+    color: red;
+    font-style: italic;
+}
